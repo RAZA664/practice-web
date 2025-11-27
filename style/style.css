@@ -1,0 +1,403 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+
+header{
+    background-color: #2D0000;
+    width: 100%;
+    height: 30px;
+    color: white;
+}
+.box{
+    width: 100%;
+    height: 30px;
+    background-color: black;
+    
+}
+.nav-bg{
+   background-color: white;
+    height: 80px;
+    font-size: 20px;
+    position: sticky;
+    top: 10px;
+   
+
+}
+ .nav-btn:hover{
+    background-color: #c53737;
+    color: white;
+ }
+ .icon-turn:hover{
+  color: blue;
+ }
+ .hero-section{
+    background: url('../images/h1_hero1.jpg.webp');
+    width: 100%;
+    height: 600px;
+    color: white;
+    background-size: cover;
+ }
+ .hero-h{
+    font-size: 55px;
+    color: white;
+   transition-delay: 7s;
+ }
+ .h-h{
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+.bttn{
+ position: absolute;
+ top: 400px;
+ left: 0;
+ color: white;
+font-weight: 500;
+background-color: red;
+border: none
+ 
+}
+.intro{
+   height: 650px;
+   /* background-color: black; */
+   background-image: url('../images/about1.jpg.webp');
+   background-repeat: no-repeat;
+   
+}
+.Box{
+   width: 160px;
+   height:160px;
+   background-color: #B40000;
+   position: absolute;
+   bottom: -10px;
+   right: 90px;
+   border-radius: 10px;
+}
+.fifty{
+   font-size: 80px;
+   color: white;
+   font-weight: 500;
+}
+.fifty0{
+   font-size: 20px;
+   word-spacing: 8px;
+   color: white;
+   font-weight: 600;
+}
+ .familylaw{
+   height: 240px;
+   background-color: rgb(122, 114, 114);
+   box-shadow: #F8F4F4;
+ }
+ .f-pic{
+   width: 50px;
+   height: 50px;
+   border-radius: 50px;
+   overflow: hidden;
+   background-color: #FBF2F2;
+    
+   background-size: cover;
+ 
+   
+ }
+.practice{
+   background: #F8F4F4;
+   
+}
+.c-p{
+   padding-left: 20px;
+   padding-right: 20px;
+   font-size: 18px;
+   color: #6A888A;
+}
+.pr{
+height: 500px;
+border-radius: 0 150px 0 0;
+background-color: #B40000;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.etc{
+   background-color:#F8F4F4 ;
+   height: 100px;
+   width: 100%;
+}
+ 
+.WH{
+   height: 40px;
+   /* border: 2px solid rgb(253, 0, 0); */
+   width: 270px;
+   font-size: 20px;
+   background-color: #B40000; 
+   color: white;
+   border: none;
+   outline: 1px solid white;
+   
+
+   
+}
+.WH:focus{
+   outline: none;
+   /* border: 1px solid red; */
+   outline: 1px solid white;
+}
+.WHK{
+   height: 150px;
+   width:270px ;
+   font-size: 20px;
+   background-color: #B40000;
+   color: white;
+   outline: 1px solid white;
+
+}
+.WHK:focus{
+outline: none;
+outline: 1px solid white;
+}
+.sub-btn{
+   padding: 10px;
+   border-radius: 10px;
+   border: none;
+   margin-left: 60px;
+   background-color: #FF6F00;
+}
+ 
+
+
+.para{
+   height: 300px;
+    width: 100%;
+   background-color: white;
+   
+}
+.logo-slider {
+  overflow: hidden;
+  padding: 20px 0;
+  /* background: #fff; */
+}
+
+.slide-track {
+  display: flex;
+  width: calc(250px * 8); /* 8 logos total (4 original + 4 duplicate) */
+  animation: scroll 8s linear infinite;
+}
+
+.slide {
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img {
+  width: 150px;
+  opacity: 0.5;
+  transition: 0.5s;
+}
+
+.slide img:hover {
+  opacity: 1;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-250px * 4)); }
+}
+
+
+ .b-1{
+   height: 400px;
+   width: 100%;
+   background-image:url('../images/section_bg1.jpg.webp') ;
+   background-size: cover;
+ }
+ .b-1-h{
+   height: 400px;
+  
+
+ }
+ .wht{
+   font-size: 60px;
+ }
+ .p-f{
+   font-size: 25px;
+ }
+
+ .footer{
+   background-color: #2D0000;
+   height: 400px;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   flex-direction: column;
+   color: white;
+ }
+ .bg-footer{
+     background-color: #2D0000;
+     font-size: 20px;
+     color: white;
+ }
+ footer{
+     background-color: #2D0000;
+     height: 200px;
+ }
+ .my-line {
+    border-bottom: 1px solid #333; /* Line ka colour aur thickness */
+    width: 100%;  
+    border-top: 1px solid  #333;                /* Full width line */
+}
+.bTB{
+   background-color: white;
+   color: #2D0000;
+   border-radius: 10px;
+   margin-top: 40px;
+   transition: 1s;
+   height: 50px;
+   
+}
+.bTB:hover{
+   background-color: #2D0000;
+   color: white;
+   border: none;
+   border: 1px solid white;
+   
+   
+}
+.font{
+   font-size: 20px;
+   word-spacing: 20px;
+}
+
+.end{
+   background-color: #2D0000;
+   margin: 0;
+   color: white;
+}
+
+
+
+
+
+ @media (max-width: 425px) {
+    /* Yahan woh CSS daalo jo 425px se choti device par apply hogi */
+ .hero-section{
+    height: 300px;
+    background-image: url('../images/image.png');
+    background-size: cover;
+ }
+ .hero-h{
+font-size: 30px;
+ }
+
+ .h-h{
+   
+   justify-content: center;
+   align-items: start;
+   height: 400px;
+ }
+ .bttn{
+ 
+ top: 260px;
+ left: 120px;
+ 
+}
+.Box{
+   bottom: -10px;
+   right: 0;
+}
+.bg-nav{
+   background-color: rgb(0, 0, 0) !important ; 
+   color: white !important;
+   text-align: center;
+    border: 1px solid black;
+   display: inline-block;
+   width: 150px;
+}
+.bg-sp{
+   color: white;
+   text-align: center;
+   width: 100px;
+   background-color: none;
+}
+.pr{
+   border-radius: 10px;
+}
+.wht{
+   font-size: 30px;
+   text-align: center;
+ }
+ .p-f{
+   font-size: 20px;
+   text-align: center;
+ }
+ .fifty{
+   font-size: 50px;
+ }
+ .Box{
+   width: 120px;
+   height:120px;
+   bottom: 10px;
+  right: 50px;
+  border-radius: 10px;
+}
+.fifty0{
+   margin: 0;
+   font-weight: 100;
+   font-size: 16px;
+}
+  footer{
+     background-color: #2D0000;
+     height: 100px;
+
+ }
+ .ms{
+   font-size: 16px;
+ }
+ .bTB{
+   text-align: center;
+   position: absolute;
+   right: 130px;
+   bottom: 2px;
+   padding: 3px;
+   height: 33px;
+ }
+ .font{
+   font-size: 18px;
+   display: block;
+   text-align: center;
+ }
+ .height-sp{
+   height: 100px;
+}
+
+ }
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 725px) {
+    /* Yahan woh CSS daalo jo 725px se choti device par apply hogi */
+}
